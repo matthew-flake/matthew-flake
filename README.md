@@ -16,7 +16,7 @@ I write for people who want to understand what they are clicking, not just copy 
 
 [![Portfolio 2026: every image and page made in ComfyUI](https://github.com/matthew-flake/portfolio/raw/main/pages/01_cover.png)](https://github.com/matthew-flake/portfolio)
 
-Seven small projects: a stylised character with consistent scenes, a sketch-to-render single-family house, one product in three campaign looks, and a set of game art studies (vehicles and naval key art, casual mobile assets, an anime character with three skins, environments and expressions). Every image and every page of the layout was made in ComfyUI on an 8 GB GPU, and the workflow for each one is in the repo.
+Eleven small projects: a stylised character with consistent scenes, a sketch-to-render single-family house, one product in three campaign looks, and a set of game art studies (vehicles and naval key art, vehicle skins and icon sets, casual mobile assets with a before-and-after makeover, an anime character with three skins, environments, expressions and fishing key art in two styles), plus a process page showing rejected first versions. Every image and every page of the layout was made in ComfyUI on an 8 GB GPU, and the workflow for each one is in the repo.
 → [**matthew-flake/portfolio**](https://github.com/matthew-flake/portfolio) · [PDF](https://github.com/matthew-flake/portfolio/raw/main/matthew-flake-portfolio-2026.pdf)
 
 ### What I work with
