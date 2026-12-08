@@ -16,31 +16,39 @@ I write for people who want to understand what they are clicking, not just copy 
 
 [![Portfolio 2026: every image and page made in ComfyUI](https://github.com/matthew-flake/portfolio/raw/main/pages/01_cover.png)](https://github.com/matthew-flake/portfolio)
 
-Eleven small projects: a stylised character with consistent scenes, a sketch-to-render single-family house, one product in three campaign looks, and a set of game art studies (vehicles and naval key art, vehicle skins and icon sets, casual mobile assets with a before-and-after makeover, an anime character with three skins, environments, expressions and fishing key art in two styles), plus a process page showing rejected first versions. Every image and every page of the layout was made in ComfyUI on an 8 GB GPU, and the workflow for each one is in the repo.
+Twenty-four projects in three parts, one recurring cast of original characters, products and places:
+
+- **Part 1 · stills (01–12):** a stylised character with consistent scenes, a sketch-to-render house, one product in three campaign looks, game art studies (vehicles, skins, icons, casual mobile, an anime character with three skins) and a process page with rejected first versions. Made on an 8 GB GPU with core nodes, page layouts included; the workflow for each image is in the repo.
+- **Part 2 · motion and sound (13–19):** the same cast in Wan 2.2 image-to-video and Animate, a talking NPC (Qwen3-TTS voice design + InfiniteTalk lip sync), a product film with sound (LTX-2), a game theme (ACE-Step), reference edits and eight image models on one brief with measured times.
+- **Part 3 · new models (20–24):** 3D assets from one image (TRELLIS.2, Pixal3D), character sheets and a team shot with the new edit models (FLUX.2 / FLUX 3 [klein], Qwen-Image 2.1), a house relit through the seasons, product shots and MiniMax H3 video.
+
+Parts 2 and 3 ran on a rented A40 through my API test runner. The test report lists what failed and what drifted, not only what worked.
 → [**matthew-flake/portfolio**](https://github.com/matthew-flake/portfolio) · [PDF](https://github.com/matthew-flake/portfolio/raw/main/matthew-flake-portfolio-2026.pdf)
 
 ### What I work with
 
-- **Workflows:** text-to-image, img2img, inpainting / outpainting, ControlNet, LoRA, consistent characters with reference latents, hi-res fix, 4× print upscaling, seamless textures, background removal
+- **Workflows:** text-to-image, img2img, inpainting / outpainting, ControlNet, LoRA, hi-res fix, 4× print upscaling, seamless textures, background removal
+- **Consistent characters:** reference latents and multi-reference edit models (FLUX.2 / FLUX 3 [klein], Qwen-Image 2.1) for turnarounds, character sheets, skins and outfit changes
+- **Video, voice and 3D:** Wan 2.2 (I2V, Animate), InfiniteTalk, LTX-2, MiniMax H3, Qwen3-TTS, ACE-Step, TRELLIS.2, Pixal3D
 - **Workflows as code:** workflows generated from Python schemas, shipped in UI and API format, with checksums and versions
-- **Automation:** batch runs through the ComfyUI `/prompt` API, CSV-driven series, release scripts
-- **QA & licensing:** every workflow tested end to end, with a written report; model licences checked before commercial use
+- **Automation:** a test runner that converts UI workflows to API format, checks for missing nodes, queues jobs through `/prompt` grouped by model and logs status and time per job (196 cloud jobs in two runs); CSV-driven series; release scripts
+- **QA & licensing:** "the job finished" is not "the result is right", so every output is checked by eye or by length after the run (in the first cloud run, 10 jobs the runner marked OK were blank canvases or cut-short audio); a written test report per repo; model licences checked before commercial use
 
 ### Repositories
 
 | Repository | What it shows |
 |---|---|
-| [portfolio](https://github.com/matthew-flake/portfolio) | 34 images and 15 layout pages, all made in ComfyUI, including game art studies and a process page, with one API workflow per image (Z-Image-Turbo, FLUX.2 [klein] 4B) |
+| [portfolio](https://github.com/matthew-flake/portfolio) | 24 projects in three parts: 69 stills and 27 layout pages, video and voice clips, music and two GLB models, all made in ComfyUI; one API workflow per Part 1 image and a test report covering 196 cloud jobs |
 | [from-noise-to-income](https://github.com/matthew-flake/from-noise-to-income) | 21 tested workflows for the book's 20 projects (Z-Image-Turbo, FLUX.2 [klein]), plus a batch script and a release script |
 | [node-by-node](https://github.com/matthew-flake/node-by-node) | 11 teaching workflows, from the first image to a full pipeline (SDXL, inpainting, ControlNet, LoRA, hi-res fix) |
 
 ### Reproducibility
 
-Each repository includes a test report (`TESTED.md`) and a list of the exact model files (`MODELS.md`). The book packs also include checksums (`SHA256SUMS.txt`). Every workflow is provided in API format, so any result can be rebuilt from its repository.
+Each repository includes a test report (`TESTED.md`) and a list of the exact model files (`MODELS.md`). The book packs also include checksums (`SHA256SUMS.txt`). The book workflows and the Part 1 portfolio workflows are provided in API format, and every Part 2 and Part 3 PNG carries the API prompt it was made with, so results can be rebuilt from the repositories.
 
 ### Setup
 
-Everything here, from the book examples and companion packs to the portfolio pieces, was made and tested on one local machine:
+The books, their companion packs and Part 1 of the portfolio were made and tested on one local machine:
 
 | Component | Spec |
 |---|---|
@@ -50,7 +58,7 @@ Everything here, from the book examples and companion packs to the portfolio pie
 | OS | Windows 11, 64-bit |
 | Software | ComfyUI 0.39, Python 3.12 |
 
-All workflows are tuned to run on 8 GB VRAM, with no cloud GPU needed.
+All book workflows are tuned to run on 8 GB VRAM, with no cloud GPU needed. Parts 2 and 3 of the portfolio (video, voice, 3D and the newest edit models) ran on a rented NVIDIA A40 (48 GB) on RunPod.
 
 ### Books
 
@@ -59,4 +67,4 @@ All workflows are tuned to run on 8 GB VRAM, with no cloud GPU needed.
 
 ### Tools
 
-ComfyUI · ComfyUI API · Z-Image-Turbo · FLUX.2 [klein] · SDXL · ControlNet · LoRA · Python · Git
+ComfyUI · ComfyUI API · Z-Image-Turbo · FLUX.2 / FLUX 3 [klein] · Qwen-Image · SDXL · ControlNet · LoRA · Wan 2.2 · LTX-2 · RunPod · Python · Git
