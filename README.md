@@ -68,4 +68,4 @@ All book workflows are tuned to run on 8 GB VRAM, with no cloud GPU needed. Part
 
 ### Tools
 
-ComfyUI · ComfyUI API · Z-Image-Turbo · FLUX.2 / FLUX 3 [klein] · Qwen-Image · SDXL · ControlNet · LoRA · Wan 2.2 · LTX-2 · RunPod · Python · Git
+ComfyUI · ComfyUI API · Z-Image-Turbo · FLUX.2 / FLUX 3 [klein] · Qwen-Image · Krea 2 · SDXL · ControlNet · LoRA · Wan 2.2 · InfiniteTalk · LTX-2 · MiniMax H3 · SCAIL 2 · Qwen3-TTS · ACE-Step · TRELLIS.2 · Pixal3D · ffmpeg · RunPod · Python · Git
