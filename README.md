@@ -59,7 +59,7 @@ The books, their companion packs and Part 1 of the portfolio were made and teste
 | OS | Windows 11, 64-bit |
 | Software | ComfyUI 0.39, Python 3.12 |
 
-All book workflows are tuned to run on 8 GB VRAM, with no cloud GPU needed. Parts 2 and 3 of the portfolio (video, voice, 3D and the newest edit models) ran on a rented NVIDIA A40 (48 GB) on RunPod.
+All book workflows are tuned to run on 8 GB VRAM, with no cloud GPU needed. Parts 2 and 3 of the portfolio (video, voice, 3D and the newest edit models) ran on a rented NVIDIA A40 (48 GB) on RunPod. How each part was made, with software, method and measured times: [portfolio → How each part was made](https://github.com/matthew-flake/portfolio#how-each-part-was-made).
 
 ### Books
 
